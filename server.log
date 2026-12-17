@@ -1,0 +1,24 @@
+2026-12-01 08:11:00 ERROR Request timeout
+2026-12-01 08:13:00 INFO User login successful
+2026-12-01 08:25:00 WARNING Retry attempt started
+2026-12-01 08:32:00 INFO Backup completed
+2026-12-01 08:46:00 INFO User login successful
+2026-12-01 09:04:00 INFO User login successful
+2026-12-01 09:12:00 WARNING Retry attempt started
+2026-12-01 09:14:00 WARNING Slow response detected
+2026-12-01 09:16:00 ERROR Database connection failed
+2026-12-01 09:34:00 ERROR Request timeout
+2026-12-01 09:48:00 INFO User login successful
+2026-12-01 10:07:00 INFO Request served
+2026-12-01 10:11:00 WARNING Retry attempt started
+2026-12-01 10:18:00 INFO User login successful
+2026-12-01 10:37:00 INFO Request served
+2026-12-01 10:53:00 WARNING Slow response detected
+2026-12-01 11:04:00 INFO Backup completed
+2026-12-01 11:16:00 INFO Request served
+2026-12-01 11:24:00 INFO Cache refreshed
+2026-12-01 11:41:00 INFO Cache refreshed
+2026-12-01 11:56:00 INFO User login successful
+2026-12-01 12:00:00 WARNING Disk usage high
+2026-12-01 12:11:00 INFO Backup completed
+2026-12-01 12:25:00 INFO User login successful
